@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Finding the Unknown">
+  <rect width="64" height="64" rx="14" fill="#183048"/>
+  <path d="M10 42c8-18 14-22 22-22s14 4 22 22" fill="none" stroke="#f4f1ea" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 20v22" stroke="#d9a441" stroke-width="2" stroke-dasharray="2 3"/>
+  <circle cx="18" cy="42" r="4" fill="#60a5fa"/>
+  <circle cx="46" cy="42" r="4" fill="#2dd4bf"/>
+  <circle cx="32" cy="28" r="3.5" fill="#c4b5fd"/>
+</svg>
